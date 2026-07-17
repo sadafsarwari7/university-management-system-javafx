@@ -113,7 +113,7 @@ git clone https://github.com/sadafsarwari7/university-management-system-javafx.g
 3. Configure:
    - JDK
    - JavaFX SDK
-   - JavaFX VM Options (if required)
+   
 
 4. Start **Apache** and **MySQL** using XAMPP.
 
