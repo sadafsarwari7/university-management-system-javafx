@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="459.0" prefWidth="632.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label layoutX="213.0" layoutY="14.0" text="Course Registaration">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <HBox layoutY="62.0" prefHeight="32.0" prefWidth="632.0">
+         <children>
+            <Label text="Name: ">
+               <HBox.margin>
+                  <Insets left="50.0" />
+               </HBox.margin>
+            </Label>
+            <TextField fx:id="stu_name" />
+            <Label text="ID: ">
+               <HBox.margin>
+                  <Insets left="50.0" />
+               </HBox.margin>
+            </Label>
+            <TextField fx:id="stu_id">
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+            </TextField>
+         </children>
+      </HBox>
+      <HBox layoutY="94.0" prefHeight="32.0" prefWidth="632.0" />
+      <HBox layoutY="103.0" prefHeight="55.0" prefWidth="632.0">
+         <children>
+            <Label text="Course:">
+               <HBox.margin>
+                  <Insets left="50.0" />
+               </HBox.margin>
+            </Label>
+            <ComboBox fx:id="course" prefWidth="150.0" />
+            <Label text="Term: ">
+               <HBox.margin>
+                  <Insets left="50.0" />
+               </HBox.margin>
+            </Label>
+            <ComboBox fx:id="term" prefWidth="150.0" />
+         </children>
+      </HBox>
+      <HBox layoutY="158.0" prefHeight="32.0" prefWidth="632.0">
+         <children>
+            <Button fx:id="RegButton" mnemonicParsing="false" onAction="#handelCourseReg" opacity="0.98" style="-fx-background-color: green;" text="Button" textFill="WHITE">
+               <HBox.margin>
+                  <Insets left="260.0" top="10.0" />
+               </HBox.margin>
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+      <TableView layoutX="2.0" layoutY="245.0" prefHeight="200.0" prefWidth="357.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="245.0">
+        <columns>
+          <TableColumn prefWidth="134.0" text="Name" />
+          <TableColumn prefWidth="83.0" text="ID" />
+            <TableColumn prefWidth="273.0" text="Course" />
+            <TableColumn prefWidth="141.0" text="Term" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

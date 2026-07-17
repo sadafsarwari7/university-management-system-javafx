@@ -1,0 +1,16 @@
+# NetBeans
+nbproject/private/
+
+# Build folders
+build/
+dist/
+
+# Java
+*.class
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
